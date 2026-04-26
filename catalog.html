@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>GoAthletic | Catalogo</title>
+    <style>
+      .catalog-container {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        gap: 30px;
+        padding: 40px;
+      }
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        padding: 20px;
+        text-align: center;
+        transition: 0.3s;
+      }
+      .card:hover {
+        border-color: var(--electric-lime);
+        transform: translateY(-5px);
+      }
+      .card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        background: #1a1a1a;
+      }
+      .price {
+        color: var(--electric-lime);
+        font-size: 1.2rem;
+        font-weight: bold;
+        margin: 10px 0;
+      }
+      .filter-section h4 {
+        color: var(--electric-lime);
+        margin-bottom: 15px;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+      }
+      .filter-section label {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 0.9rem;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="logo">GOATHLETIC</a>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li>
+          <a href="catalog.html" style="color: var(--electric-lime)"
+            >Catalogo</a
+          >
+        </li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="inventory.html">Inventario</a></li>
+      </ul>
+    </nav>
+
+    <div class="catalog-container">
+      <aside class="glass" style="height: fit-content">
+        <div class="filter-section">
+          <h4>Categorías</h4>
+          <label><input type="checkbox" /> Calzado</label>
+          <label><input type="checkbox" /> Ropa Técnica</label>
+          <label><input type="checkbox" /> Suplementos</label>
+          <label><input type="checkbox" /> Accesorios</label>
+        </div>
+      </aside>
+
+      <main class="product-grid">
+        <div class="card glass">
+          <img
+            src="https://salvajetentacion.mx/cdn/shop/files/e0d536fc-90ad-4730-8c91-726e06b4332c.jpg?v=1768032463"
+            alt="Calzado"
+          />
+          <h4>Zapatillas Elite Run</h4>
+          <p class="price">$1,129.99</p>
+          <button class="btn" style="width: 100%; font-size: 0.8rem">
+            Añadir al Carrito
+          </button>
+        </div>
+        <div class="card glass">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6jxh18ISiY7odTqj_w_rVqXd4MfWETRPwXg&s"
+            alt="Proteina"
+          />
+          <h4>Proteína Isolatada</h4>
+          <p class="price">$1055.00</p>
+          <button class="btn" style="width: 100%; font-size: 0.8rem">
+            Añadir al Carrito
+          </button>
+        </div>
+        <div class="card glass">
+          <img
+            src="https://product-media.cdn.t1.com/product-channel/50321/2025/9/4/97701e3ae18f25b191b48ec92373911f.png"
+            alt="Accesorio"
+          />
+          <h4>Bolso Deportivo 40L</h4>
+          <p class="price">$1045.00</p>
+          <button class="btn" style="width: 100%; font-size: 0.8rem">
+            Añadir al Carrito
+          </button>
+        </div>
+        <div class="card glass">
+          <img
+            src="https://cdn.napali.app/static/RV/default/category-assets/experiences/2021/howto/img///how-to/active/choose-compression-shorts/compression-shorts-for-women.jpg"
+            alt="Ropa"
+          />
+          <h4>Shorts de Compresión</h4>
+          <p class="price">$1129.99</p>
+          <button class="btn" style="width: 100%; font-size: 0.8rem">
+            Añadir al Carrito
+          </button>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

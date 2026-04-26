@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>GoAthletic | Ofertas Especiales</title>
+    <style>
+      .promo-header {
+        text-align: center;
+        padding: 60px 20px;
+        border-bottom: 1px solid var(--glass-border);
+      }
+      .timer {
+        font-family: monospace;
+        color: var(--electric-lime);
+        font-size: 2rem;
+        margin: 20px 0;
+      }
+      .deals-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        padding: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .deal-card {
+        position: relative;
+        padding: 25px;
+        overflow: hidden;
+      }
+      .off-badge {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: #ff4444;
+        color: white;
+        padding: 5px 15px;
+        font-weight: bold;
+        border-radius: 4px;
+        z-index: 10;
+      }
+      .old-price {
+        text-decoration: line-through;
+        color: #777;
+        margin-right: 10px;
+        font-size: 1rem;
+      }
+      .new-price {
+        color: var(--electric-lime);
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="logo">GOATHLETIC</a>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalog.html">Catalogo</a></li>
+        <li>
+          <a href="ofertas.html" style="color: var(--electric-lime)">Ofertas</a>
+        </li>
+        <li><a href="inventory.html">Inventario</a></li>
+      </ul>
+    </nav>
+
+    <div class="promo-header">
+      <h1 style="font-size: 3rem">
+        OFERTAS <span style="color: var(--electric-lime)">FLASH</span>
+      </h1>
+      <p>Precios imbatibles por tiempo limitado.</p>
+      <div class="timer">CIERRA EN: 03:45:12</div>
+    </div>
+
+    <div class="deals-grid">
+      <div class="deal-card glass">
+        <div class="off-badge">-50%</div>
+        <img
+          src="https://via.placeholder.com/300x200/121212/ccff00?text=Oferta+1"
+          style="width: 100%; border-radius: 10px; margin-bottom: 15px"
+        />
+        <h3>Camiseta Térmica Alpha</h3>
+        <p>
+          <span class="old-price">$230.00</span
+          ><span class="new-price">$115.00</span>
+        </p>
+        <button class="btn" style="width: 100%; margin-top: 15px">
+          Aprovechar Oferta
+        </button>
+      </div>
+
+      <div class="deal-card glass">
+        <div class="off-badge">-30%</div>
+        <img
+          src="https://via.placeholder.com/300x200/121212/ccff00?text=Oferta+2"
+          style="width: 100%; border-radius: 10px; margin-bottom: 15px"
+        />
+        <h3>Creatina Monohidratada</h3>
+        <p>
+          <span class="old-price">$340.00</span
+          ><span class="new-price">$238.00</span>
+        </p>
+        <button class="btn" style="width: 100%; margin-top: 15px">
+          Aprovechar Oferta
+        </button>
+      </div>
+
+      <div class="deal-card glass">
+        <div class="off-badge">-40%</div>
+        <img
+          src="https://via.placeholder.com/300x200/121212/ccff00?text=Oferta+3"
+          style="width: 100%; border-radius: 10px; margin-bottom: 15px"
+        />
+        <h3>Smartwatch Sport v2</h3>
+        <p>
+          <span class="old-price">$550.00</span
+          ><span class="new-price">$330.00</span>
+        </p>
+        <button class="btn" style="width: 100%; margin-top: 15px">
+          Aprovechar Oferta
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

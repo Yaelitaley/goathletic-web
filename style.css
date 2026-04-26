@@ -1,0 +1,18 @@
+:root {
+  --deep-charcoal: #121212;
+  --electric-lime: #ccff00;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+body { font-family: sans-serif; background: #080808; color: white; margin: 0; }
+nav { display: flex; justify-content: space-between; padding: 20px 5%; background: rgba(0,0,0,0.9); border-bottom: 1px solid var(--glass-border); }
+.logo { font-weight: 900; color: var(--electric-lime); text-decoration: none; font-size: 1.5rem; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav ul li a { color: white; text-decoration: none; font-size: 0.8rem; text-transform: uppercase; font-weight: bold; }
+nav ul li a:hover { color: var(--electric-lime); }
+.glass { background: var(--glass-bg); border: 1px solid var(--glass-border); backdrop-filter: blur(10px); border-radius: 10px; padding: 20px; }
+.btn { background: var(--electric-lime); color: black; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 5px; display: inline-block; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--glass-border); font-size: 0.85rem; }
+th { color: var(--electric-lime); text-transform: uppercase; }
+.status-ok { color: #00ff00; } .status-low { color: #ffa500; } .status-crit { color: #ff4444; }

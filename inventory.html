@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .img-thumb {
+        width: 45px;
+        height: 45px;
+        object-fit: cover;
+        border-radius: 5px;
+        border: 1px solid var(--electric-lime);
+        background: #1a1a1a;
+      }
+      td {
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="logo">GOATHLETIC</a>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalog.html">Catalogo</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="inventory.html">Inventario</a></li>
+      </ul>
+    </nav>
+    <div style="padding: 40px">
+      <h2>
+        Gestion de Productos
+        <span style="color: var(--electric-lime)">Inventario</span>
+      </h2>
+      <table class="glass">
+        <thead>
+          <tr>
+            <th>Imagen</th>
+            <th>Producto</th>
+            <th>SKU</th>
+            <th>Stock</th>
+            <th>Estado</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img
+                src="https://b2cimpulsmx.vtexassets.com/arquivos/ids/380270-800-800?v=638716318393500000&width=800&height=800&aspect=true"
+                class="img-thumb"
+              />
+            </td>
+            <td>Zapatillas Pro Run</td>
+            <td>GA-FW-01</td>
+            <td>42</td>
+            <td class="status-ok">OK</td>
+            <td>$1,120</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://i.pinimg.com/736x/ec/d4/85/ecd4857bf34bd6e5d8197ec5d5fe24c5.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Camiseta Compresion</td>
+            <td>GA-AP-01</td>
+            <td>120</td>
+            <td class="status-ok">OK</td>
+            <td>$2,035</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXmXAFCFmoQPQ0mMBNUlHwpabK29wkjixZ8w&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>Proteina Whey 2kg</td>
+            <td>GA-SU-01</td>
+            <td>5</td>
+            <td class="status-crit">CRITICO</td>
+            <td>$555</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://contents.mediadecathlon.com/p2720265/k$80a4f297e7a4c3f0da3bdb7c4954bd4a/mancuerna-de-cross-training-y-musculacion-hexagonal-negra-de-10-kg.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Mancuernas 10kg</td>
+            <td>GA-AC-01</td>
+            <td>12</td>
+            <td class="status-low">BAJO</td>
+            <td>$760</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/anh/anh20416/y/40.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Creatina 500g</td>
+            <td>GA-SU-02</td>
+            <td>3</td>
+            <td class="status-crit">CRITICO</td>
+            <td>$430</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://www.innovasport.com/medias/short-nike-running-division-is-FV6361-629-3.jpg?context=bWFzdGVyfGltYWdlc3wxNTk5MzR8aW1hZ2UvanBlZ3xhVzFoWjJWekwyaGhOaTlvWVRrdk1USTNOekkyTURVMk1qUXpOVEF1YW5Cbnw5MzZlMzU1MjUxMjVkZWQyNTY4ODBhMTMyZTczNWVhZmNmZjIxNTgxZjFjNDhjYmU5N2NkNTNlNTYxYjI0NDlk"
+                class="img-thumb"
+              />
+            </td>
+            <td>Shorts Running</td>
+            <td>GA-AP-02</td>
+            <td>50</td>
+            <td class="status-ok">OK</td>
+            <td>$225</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vUdXrFCCc-ABGFdc9VOX4R2LeUZC7ewOMQ&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>Guantes Gym</td>
+            <td>GA-AC-02</td>
+            <td>18</td>
+            <td class="status-low">BAJO</td>
+            <td>$220</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://resources.sears.com.mx/medios-plazavip/mkt/65865a01a39d6_91jpg.jpg?scale=500&qlty=75"
+                class="img-thumb"
+              />
+            </td>
+            <td>Bote Agua 1L</td>
+            <td>GA-AC-03</td>
+            <td>200</td>
+            <td class="status-ok">OK</td>
+            <td>$212</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX52XFYfFCNZWTOKtzCTh15nwUS_C185_Iug&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>Cinta Correr Pro</td>
+            <td>GA-EQ-01</td>
+            <td>2</td>
+            <td class="status-crit">CRITICO</td>
+            <td>$12,200</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0HoOQvcYRbJvC5z7zAXqlwFcI8tsbbnsHgA&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>BCAA Amino</td>
+            <td>GA-SU-03</td>
+            <td>45</td>
+            <td class="status-ok">OK</td>
+            <td>$328</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqUbW3fCxRGNKKb0bVCqqnvCwmAr25voc47A&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>Yoga Mat 6mm</td>
+            <td>GA-AC-04</td>
+            <td>15</td>
+            <td class="status-low">BAJO</td>
+            <td>$340</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg2rcKxTMPQJ7_jV7Tvgq0I7deROQWiotCxg&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>Sudadera Termica</td>
+            <td>GA-AP-03</td>
+            <td>30</td>
+            <td class="status-ok">OK</td>
+            <td>$255</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://contents.mediadecathlon.com/p2522056/k$185ff56e2099453a11753ed9ef556270/reloj-inteligente-deportivo-para-cardio-m-negro-cw500.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Reloj Deportivo</td>
+            <td>GA-EQ-02</td>
+            <td>10</td>
+            <td class="status-low">BAJO</td>
+            <td>$1,150</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://ss201.liverpool.com.mx/xl/1128003858.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Bandas Resistencia</td>
+            <td>GA-AC-05</td>
+            <td>85</td>
+            <td class="status-ok">OK</td>
+            <td>$515</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://http2.mlstatic.com/D_NQ_NP_612165-MLA99487896408_112025-O.webp"
+                class="img-thumb"
+              />
+            </td>
+            <td>Cuerda de Salto</td>
+            <td>GA-AC-06</td>
+            <td>4</td>
+            <td class="status-crit">CRITICO</td>
+            <td>$718</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://http2.mlstatic.com/D_Q_NP_2X_730209-MLU79348246863_092024-P.webp"
+                class="img-thumb"
+              />
+            </td>
+            <td>Mochila 40L</td>
+            <td>GA-AC-07</td>
+            <td>22</td>
+            <td class="status-ok">OK</td>
+            <td>$545</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW4ffJIXgdvlsMmFIPR49zzDjw0cda6qFj9w&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>Barritas (Caja)</td>
+            <td>GA-SU-04</td>
+            <td>60</td>
+            <td class="status-ok">OK</td>
+            <td>$320</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://site-product.innovasport.com/img-test/JP2338/JP2338_1-300x300.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Gorra Running</td>
+            <td>GA-AP-04</td>
+            <td>40</td>
+            <td class="status-ok">OK</td>
+            <td>$218</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://hoka.mx/cdn/shop/files/1122930-DBIWE_x4_1db922e2-a9b9-4f83-9ed5-e0b264a6525f.jpg?v=1750277032"
+                class="img-thumb"
+              />
+            </td>
+            <td>Calcetines Pack x3</td>
+            <td>GA-AP-05</td>
+            <td>150</td>
+            <td class="status-ok">OK</td>
+            <td>$212</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://www.profitnessmx.com/image/catalog/Bullfit/Accesorios/bullfit-rodillo-masaje-deep-tissue-massage-roller.jpeg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Rodillo Masaje</td>
+            <td>GA-AC-08</td>
+            <td>8</td>
+            <td class="status-low">BAJO</td>
+            <td>$235</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://essentialsmx.com/cdn/shop/files/dark-blood-pre-entreno-focus-energy-pump-9838861.png?v=1768405632&width=800"
+                class="img-thumb"
+              />
+            </td>
+            <td>Pre-Entreno Nitro</td>
+            <td>GA-SU-05</td>
+            <td>25</td>
+            <td class="status-ok">OK</td>
+            <td>$838</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://martimx.vtexassets.com/arquivos/ids/1265430-800-800?v=638524199052170000&width=800&height=800&aspect=true"
+                class="img-thumb"
+              />
+            </td>
+            <td>Rodilleras Cross</td>
+            <td>GA-AC-09</td>
+            <td>14</td>
+            <td class="status-low">BAJO</td>
+            <td>$530</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://resources.sears.com.mx/medios-plazavip/mkt/640394120918e_2png.jpg?scale=500&qlty=75"
+                class="img-thumb"
+              />
+            </td>
+            <td>Pantalon Yoga</td>
+            <td>GA-AP-06</td>
+            <td>28</td>
+            <td class="status-ok">OK</td>
+            <td>$340</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIAlIdQguy73w_BDHW_rOXIibBN6udJsLhoA&s"
+                class="img-thumb"
+              />
+            </td>
+            <td>proteccion manos</td>
+            <td>GA-AC-10</td>
+            <td>100</td>
+            <td class="status-ok">OK</td>
+            <td>$110</td>
+          </tr>
+          <tr>
+            <td>
+              <img
+                src="https://anamarialajusticia.com/422-large_default/magnesio-total-sabor-limon-200ml-liquido.jpg"
+                class="img-thumb"
+              />
+            </td>
+            <td>Magnesio Liquido</td>
+            <td>GA-SU-06</td>
+            <td>33</td>
+            <td class="status-ok">OK</td>
+            <td>$812</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
